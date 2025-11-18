@@ -1,0 +1,128 @@
+<!-- ============================================================
+ Food Freedom America Website
+ Author: [Your Name Here]
+ Notes:
+ - This site uses static HTML, CSS, and JS.
+ - Edit text content below the section headers.
+ - Replace images in the /images/ folder.
+ - Main styles are in style.css.
+ - Meta descriptions, titles, and keywords are in the <head> section.
+ - Favicon and logo located in /images/.
+ - Navigation links can be edited in the <nav> element.
+============================================================ -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Food Freedom America | Home</title>
+  <meta name="description" content="Food Freedom America connects every household to affordable, sustainable food sources — empowering communities to grow, catch, and share food for long-term stability." />
+  <meta name="keywords" content="food access, hunger relief, sustainability, greenhouse, community garden, nutrition, nonprofit, food pantry, affordable food, Food Freedom America" />
+  <meta name="author" content="Food Freedom America" />
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:title" content="Food Freedom America" />
+  <meta property="og:description" content="Connecting every household to affordable, sustainable food sources — and empowering communities to grow their own." />
+  <meta property="og:image" content="images/logo.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://foodfreedomamerica.org" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- ======================= HEADER / NAVIGATION ======================= -->
+  <header>
+    <div class="navbar">
+      <a href="index.html">
+        <img src="images/logo.png" alt="Food Freedom America Logo" class="logo" />
+      </a>
+      <nav>
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="find-food.html">Find Food Now</a></li>
+          <li><a href="affordable-access.html">Affordable Food Access</a></li>
+          <li><a href="nutrition.html">Increased Nutrition</a></li>
+          <li><a href="partners.html">Partners & Supporters</a></li>
+          <li><a href="blog.html">Blogs</a></li>
+          <li><a href="about.html">About Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ======================= HERO SECTION ======================= -->
+  <section class="hero">
+    <!-- 🔧 EDIT BELOW: Mission statement -->
+    <h1>Transforming Scarcity into Abundance</h1>
+    <p>
+     Food Freedom America exists to eliminate hunger and poverty in the U.S. and Canada by 
+1) Connecting every household to immediate, affordable, and sustainable food sources — while 
+2) Empowering individuals and communities to grow/catch some of their own food reducing the pressure of increasing food costs, and 
+3) Improving family nutrition while sharing abundance, and building long-term income stability. 
+We unite technology, partners, and grassroots action to transform scarcity into abundance, across all ZIP codes.
+
+    </p>
+  </section>
+
+  <!-- ======================= FEATURE CARDS ======================= -->
+  <section class="overview">
+    <!-- 🔧 EDIT BELOW: Overview cards -->
+    <div class="card">
+      <img src="images/greenhouse1.jpg" alt="Greenhouse extending growing season" />
+      <h2>Grow Your Own</h2>
+      <p>A greenhouse can extend your growing season and help your family save on food costs year-round.</p>
+      <a href="affordable-access.html" class="button">Learn More</a>
+    </div>
+
+    <div class="card">
+    <figure>
+  <img src="images/sprouts.jpg" alt="Sprouts in tray." />
+  <figcaption class="sr-only">
+    Photo by <a href="https://www.freepik.com/free-photo/organic-health-nature-fresh-green_1044807.htm">mrsiraphol on Freepik</a>
+  </figcaption>
+</figure>
+
+<style>
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+  }
+</style>
+      <h2>Nutrition</h2>
+      <p>Sprouts & Microgreens can offer up to 40x the nutrition per ounce verses mature vegtables.</p>
+      <a href="nutrition.html" class="button">Explore Nutrition</a>
+    </div>
+
+    <div class="card">
+      <img src="images/community.jpg" alt="Community food access" />
+      <h2>Find Food Now</h2>
+      <p>Local Food Pantries, 
+Community Kitchens & Free Meals,
+Emergency Meal Delivery (hot meals, seniors, disabled).
+If you need to know where to go, now, today for free food or meals
+go to <a href="https://www.feedingamerica.org" target="_blank" rel="noopener noreferrer">
+    FeedingAmerica.org
+  </a> and type in your zip code.
+</p>
+      <a href="find-food.html" class="button">Find Food</a>
+    </div>
+  </section>
+
+  <!-- ======================= FOOTER ======================= -->
+  <footer>
+    <p>© Food Freedom America. All rights reserved.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
